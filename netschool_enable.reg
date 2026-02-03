@@ -1,0 +1,33 @@
+Windows Registry Editor Version 5.00
+
+; --- Bat lai tinh nang cho NetSupport School Tutor ---
+[HKEY_CURRENT_USER\Software\NetSupport Ltd\PCICTL\ConfigList\NetSupport School]
+"UI\\DisableChat"="0"
+"UI\\DisableClipBoard"="0"
+"UI\\DisableFileTransfer"="0"
+"UI\\DisableShow"="0"
+"UI\\DisableBlankScreen"="0"
+"UI\\DisableWatch"="0"
+"UI\\DisableShare"="0"
+"UI\\DisableControl"="0"
+"UI\\DisableReplay"="0"
+"UI\\DisableReboot"="0"
+"UI\\DisableMessage"="0"
+"UI\\DisableExec"="0"
+"UI\\DisableRegistryIO"="0"
+
+; --- Bat lai tinh nang cho NetSupport Manager Control ---
+[HKEY_CURRENT_USER\Software\NetSupport Ltd\PCICTL\ConfigList\Standard]
+"UI\\DisableChat"="0"
+"UI\\DisableClipBoard"="0"
+"UI\\DisableFileTransfer"="0"
+"UI\\DisableShow"="0"
+"UI\\DisableBlankScreen"="0"
+"UI\\DisableWatch"="0"
+"UI\\DisableShare"="0"
+"UI\\DisableControl"="0"
+"UI\\DisableReplay"="0"
+"UI\\DisableReboot"="0"
+"UI\\DisableMessage"="0"
+"UI\\DisableExec"="0"
+"UI\\DisableRegistryIO"="0"
